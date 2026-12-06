@@ -8,8 +8,12 @@ This folder maps useful external research and tools for Roblox thumbnail creatio
 | IAmCosmin-YT — roblox-thumbnail-skill | Research-led thumbnail workflow and production notes | https://github.com/IAmCosmin-YT/roblox-thumbnail-skill |
 | SmnHrr — roblox-ai-research | Large visual research collection and reference categories | https://github.com/SmnHrr/roblox-ai-research |
 | pomarotte — roblox-reference-library | Browse and compare icons/thumbnails by genre and visual similarity | https://github.com/pomarotte/roblox-reference-library |
-| isaiahagi — roblox-ai | Additional research library and thumbnail reference index | https://github.com/isaiahagi/roblox-ai |
+| isaiahagi — roblox-ai | Game examples, creator posts, Roblox docs visuals, and CC0 audio | https://github.com/isaiahagi/roblox-ai |
 | juztripper — roblox-icon-tool | Icon-focused preparation and production utility | https://github.com/juztripper/roblox-icon-tool |
+
+## Licensed local collections
+
+See [licensed-reference-index.md](licensed-reference-index.md) for the rights-separated index. Run [fetch-licensed-assets.ps1](../scripts/fetch-licensed-assets.ps1) from PowerShell to fetch only the upstream Roblox documentation visuals (CC BY 4.0) and CC0 sound effects. The fetch script intentionally excludes game thumbnails, game icons, logos, and creator-post media.
 
 ## How to study a reference
 
@@ -27,4 +31,4 @@ Extract the design principle. Do not trace the image or reuse its characters, lo
 
 See Roblox's official [Creator documentation](https://create.roblox.com/docs/production/publishing/thumbnails) for current publishing requirements.
 
-A public repository or MIT-licensed source code does not mean every image inside is reusable. See [source-catalog.md](source-catalog.md).
+A public repository or MIT-licensed source code does not mean every image inside is reusable. See [source-catalog.md](source-catalog.md) and [third-party asset notices](../LICENSES/THIRD_PARTY_ASSETS.md).
