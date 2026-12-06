@@ -6,16 +6,17 @@ The goal is not to imitate generic AI art. Build a clear visual promise, study r
 
 ## Start here
 
-1. Read [the thumbnail skill](SKILL.md).
-2. Follow the [ChatGPT + Gemini workflow](workflows/chatgpt-gemini.md).
-3. Fill in the [creative brief](templates/creative-brief.md).
-4. Use the [composition playbook](modules/composition-playbook.md).
-5. Use the [R6 character direction guide](modules/r6-character-direction.md) when appropriate.
-6. Build prompts with the [prompt engineering playbook](modules/prompt-engineering.md).
-7. Critique results with the [thumbnail critique rubric](modules/thumbnail-critique.md).
-8. Read the [icon and thumbnail research](references/icon-thumbnail-research.md).
-9. Analyse examples with the [reference analysis sheet](templates/reference-analysis.md).
-10. Browse the [reference library](references/README.md).
+1. Start with the [single-entry workflow](START-HERE.md) for ChatGPT and Gemini.
+2. Read [the thumbnail skill](SKILL.md).
+3. Follow the [ChatGPT + Gemini workflow](workflows/chatgpt-gemini.md).
+4. Fill in the [creative brief](templates/creative-brief.md).
+5. Use the [composition playbook](modules/composition-playbook.md).
+6. Use the [R6 character direction guide](modules/r6-character-direction.md) when appropriate.
+7. Build prompts with the [prompt engineering playbook](modules/prompt-engineering.md).
+8. Critique results with the [thumbnail critique rubric](modules/thumbnail-critique.md).
+9. Read the [icon and thumbnail research](references/icon-thumbnail-research.md).
+10. Analyse examples with the [reference analysis sheet](templates/reference-analysis.md).
+11. Browse the [reference library](references/README.md).
 
 ## Repository structure
 
