@@ -1,6 +1,6 @@
 # Reference library
 
-This folder maps useful external research and tools for Roblox thumbnail creation. It favors source links and study instructions over copying other creators' artwork.
+This folder maps useful external research and tools for Roblox thumbnail creation. It favors source links and study instructions over copying other creators' artwork. Start with the [visual reference catalog](visual-reference-catalog.md) for a genre-based shortlist and live galleries, then record findings with the [reference analysis sheet](../templates/reference-analysis.md).
 
 | Source | Best use | Link |
 |---|---|---|
