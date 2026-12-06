@@ -59,7 +59,7 @@ Follow [the ChatGPT + Gemini workflow](workflows/chatgpt-gemini.md).
 
 ## 8. Analyze references without copying
 
-Start with [references/README.md](references/README.md) and [references/licensed-reference-index.md](references/licensed-reference-index.md). Study reference images for hierarchy, silhouette, camera, color, lighting, typography and genre conventions. Do not reproduce another game's exact characters, logo, or thumbnail composition. Do not treat public availability as permission to redistribute artwork.
+Start with [the icon and thumbnail research](references/icon-thumbnail-research.md), then browse [references/README.md](references/README.md) and [the licensed reference index](references/licensed-reference-index.md). Use the [reference analysis sheet](templates/reference-analysis.md) for each example. Keep icon analysis separate from thumbnail analysis: icons need a strong compact identity and must read when tiny; thumbnails need a clear gameplay story in a 16:9 scene. Study hierarchy, silhouette, camera, color, lighting, typography and genre conventions. Do not reproduce another game's exact characters, logo, or thumbnail composition. Do not treat public availability as permission to redistribute artwork.
 
 ## 9. Critique every result
 
