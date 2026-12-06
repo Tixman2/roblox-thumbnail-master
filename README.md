@@ -17,6 +17,7 @@ The goal is not to imitate generic AI art. Build a clear visual promise, study r
 9. Read the [icon and thumbnail research](references/icon-thumbnail-research.md).
 10. Analyse examples with the [reference analysis sheet](templates/reference-analysis.md).
 11. Browse the [reference library](references/README.md).
+12. Use the [visual reference catalog](references/visual-reference-catalog.md) to find real icons and thumbnails by genre.
 
 ## Repository structure
 
