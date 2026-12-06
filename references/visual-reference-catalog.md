@@ -45,10 +45,10 @@ These are examples to inspect, not claims that every listed game's current artwo
 - [Slap Battles](https://www.roblox.com/games/6403373529/Slap-Battles) — inspect how a simple central mechanic is branded.
 
 ### Comedy, physics and unusual concepts
-- [Fling Things and People](https://www.roblox.com/games/ fling-things-placeholder) — inspect absurd physical comedy if the current game page is available; verify the correct URL before use.
-- [Throw Food For Animals](https://www.roblox.com/games/throw-food-for-animals) — inspect the curiosity hook and animal reactions; verify the current game URL through Roblox search.
-- [Clean the World!](https://www.roblox.com/charts) — use the live charts to locate the current experience and inspect its cleanup/progression visual promise.
-- [Steal An Egg](https://www.roblox.com/charts) — use the live charts to inspect the current experience page; do not assume the thumbnail is stable.
+- [Fling Things and People](https://www.roblox.com/games/6961824067/Fling-Things-and-People) — inspect absurd physical comedy, object interaction and readable chaos.
+- [Throw Food For Animals](https://www.roblox.com/games/120219252362013/Throw-Food-For-Animals) — inspect the curiosity hook, food-throwing mechanic and animal reactions.
+- [Clean the World!](https://www.roblox.com/charts) — find the current listing through the live charts and inspect its cleanup/progression visual promise; no verified direct game URL is included yet.
+- [Steal An Egg](https://www.roblox.com/charts) — find the current listing through the live charts and inspect its current icon and thumbnails; no verified direct game URL is included yet.
 
 ## How to use this catalog
 
