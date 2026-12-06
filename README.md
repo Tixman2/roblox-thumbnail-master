@@ -1,29 +1,38 @@
 # Roblox Thumbnail Master
 
-A practical art-direction and research toolkit for high-impact Roblox game thumbnails and icons.
+A practical art-direction and research toolkit for original, high-impact Roblox game thumbnails and icons.
 
-The goal is not to imitate generic AI art. Build a clear visual promise, use a strong focal point, study real Roblox references, and check that the image still reads at feed size.
+The goal is not to imitate generic AI art. Build a clear visual promise, study real references responsibly, direct the composition and characters precisely, generate, then critique and iterate.
 
 ## Start here
 
 1. Read [the thumbnail skill](SKILL.md).
-2. Use the [creative brief](templates/creative-brief.md) before making a thumbnail.
-3. Browse the [reference library](references/README.md).
-4. Review the [licensed reference index](references/licensed-reference-index.md).
-5. Apply the [visual direction guide](references/visual-direction.md).
-6. Check [Roblox's publishing requirements](https://create.roblox.com/docs/production/publishing/thumbnails).
+2. Follow the [ChatGPT + Gemini workflow](workflows/chatgpt-gemini.md).
+3. Fill in the [creative brief](templates/creative-brief.md).
+4. Use the [composition playbook](modules/composition-playbook.md).
+5. Use the [R6 character direction guide](modules/r6-character-direction.md) when appropriate.
+6. Build prompts with the [prompt engineering playbook](modules/prompt-engineering.md).
+7. Critique results with the [thumbnail critique rubric](modules/thumbnail-critique.md).
+8. Browse the [reference library](references/README.md).
 
 ## Repository structure
 
-- `SKILL.md` — repeatable workflow and art-direction rules.
-- `references/` — curated external research, reference sources, and usage notes.
+- `SKILL.md` — main workflow and art-direction rules.
+- `workflows/` — practical ChatGPT and Gemini handoff.
+- `modules/` — composition, R6 direction, prompt engineering and quality critique.
+- `references/` — curated external research and rights notes.
 - `assets/` — destination for legally redistributable reference collections.
-- `scripts/fetch-licensed-assets.ps1` — fetches only the upstream collections identified as CC BY 4.0 and CC0.
+- `scripts/fetch-licensed-assets.ps1` — optional PC script for approved upstream collections.
+- `.github/workflows/fetch-licensed-assets.yml` — mobile-friendly GitHub Actions workflow for fetching the approved collections.
 - `LICENSES/THIRD_PARTY_ASSETS.md` — third-party attribution and license notices.
 - `templates/` — reusable creative brief.
+
+## Using it with AI models
+
+The workflow is designed for ChatGPT and Gemini. The repository does not automatically install itself into either model. In each chat, attach or paste the relevant files, or copy the instructions into a Project/Gem/custom instruction setup where supported. See [the workflow guide](workflows/chatgpt-gemini.md).
 
 ## Third-party rights
 
 A public GitHub repository is not automatically a free image pack. MIT licensing of source code does not license third-party artwork. This repository deliberately excludes Roblox game thumbnails, icons, creator-post images, and logos unless their owners grant redistribution rights.
 
-The fetch script retrieves only the Roblox documentation visuals and CC0 audio collection explicitly identified as reusable by the upstream project. These are supporting reference material, not thousands of freely reusable Roblox thumbnails. Read [the asset notices](LICENSES/THIRD_PARTY_ASSETS.md) and [the licensed reference index](references/licensed-reference-index.md) before using or redistributing anything.
+The fetched Roblox documentation visuals and CC0 sound effects are supporting collections, not thousands of reusable Roblox thumbnails. Read [the asset notices](LICENSES/THIRD_PARTY_ASSETS.md) and [the licensed reference index](references/licensed-reference-index.md) before using or redistributing anything.
