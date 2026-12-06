@@ -20,7 +20,6 @@ These titles are selected because their themes are close to collection, eggs, pe
 | [Be an Egg](https://www.roblox.com/games/98255877724007) | Egg identity is directly relevant | How one large egg reads at thumbnail size; character/egg scale |
 | [Hatch Puppies!](https://www.roblox.com/games/75396613949606) | Hatching and collectible reward loop | Pet reveal, expressive reaction, reward hierarchy |
 | [Plant Adventure](https://www.roblox.com/games/100077490958006) | Bright collection / nature theme | Saturated greens, simple environment, readable collectibles |
-| [+1 Garden Evolution](https://www.roblox.com/games/100290935336?) | Garden progression theme | Large plant/object scale, progression cues |
 | [+1 Dino Evolution](https://www.roblox.com/games/103138601755519) | Exaggerated evolution and collectible creatures | Size contrast, creature silhouette, strong focal point |
 | [Grow Your Rubik's Cube!](https://www.roblox.com/games/134116960937811) | Simple absurd object-progression premise | One oversized object, clear before/after story |
 | [Lucky Block Battles](https://www.roblox.com/games/6228652683) | Recognizable collectible / jackpot object | Strong object silhouette, rarity and surprise cues |
@@ -28,8 +27,6 @@ These titles are selected because their themes are close to collection, eggs, pe
 | [Muscle Legends](https://www.roblox.com/games/3623096087) | Established simulator visual language | Exaggerated scale and readable character posing |
 | [Bee Swarm Simulator](https://www.roblox.com/games/1537690962) | Collection/progression reference | Dense collectible world without losing focal hierarchy |
 | [Pet Simulator 99](https://www.roblox.com/games/8737899170) | Pet collection and rarity language | Huge reward subject, rarity contrast, character reactions |
-
-**URL verification note:** the +1 Garden Evolution URL above must be checked against the catalogue before use; if it fails, search the exact experience name in Roblox and replace it only with a verified page.
 
 ## Reference selection rules
 
