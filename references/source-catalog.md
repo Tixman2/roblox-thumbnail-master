@@ -1,6 +1,6 @@
 # Third-party source catalog
 
-This catalog links to the original maintainers and explains what to study. This repository does not mirror their code or image datasets.
+This catalog links to the original maintainers and explains what to study. It distinguishes software licenses from the rights in bundled media.
 
 ## 1. 1nird/rbx-thumbnail
 https://github.com/1nird/rbx-thumbnail
@@ -14,7 +14,7 @@ https://github.com/1nird/rbx-thumbnail
 ## 2. IAmCosmin-YT/roblox-thumbnail-skill
 https://github.com/IAmCosmin-YT/roblox-thumbnail-skill
 
-**Use it for:** Research-led Roblox thumbnails, icons, devlogs, Shorts, and production/testing. The project describes studying hundreds of Roblox experiences and promotional images.
+**Use it for:** Research-led Roblox thumbnails, icons, devlogs, Shorts, and production/testing. The project describes studying Roblox experiences and promotional images.
 
 **Take away:** Base decisions on observed patterns across a genre rather than personal taste alone.
 
@@ -36,16 +36,16 @@ https://github.com/pomarotte/roblox-reference-library
 
 **Take away:** Find examples from the same genre and compare composition patterns.
 
-**Rights:** The application code is MIT-licensed, but the artwork dataset has separate rights and is not automatically redistributed by the application. Read the original notices and dataset terms.
+**Rights:** The application code is MIT-licensed, but the README says the application does not redistribute the underlying image dataset. The artwork has separate rights. Use the original dataset source and comply with its terms; do not copy it into this repository by default.
 
 ## 5. isaiahagi/roblox-ai
 https://github.com/isaiahagi/roblox-ai
 
-**Use it for:** An additional research and reference collection, including thumbnail-related material and other Roblox visual categories.
+**Use it for:** A large reference index. Its current README reports 755 game icons/thumbnails, 3,732 Roblox documentation visuals, 2,210 CC0 audio files, and additional UI, motion, and creator-post references. Counts may change.
 
-**Take away:** Identify genre conventions and visual techniques, then create your own scene and assets.
+**Take away:** Use the game collection to study real genre conventions, and the documentation collection to study interface and Roblox presentation patterns.
 
-**Rights:** The collection contains third-party images and other media. Do not assume blanket reuse permission.
+**Rights:** Its README explicitly says game art belongs to the games' creators and linked creator posts belong to their authors. It identifies Roblox documentation visuals as CC BY 4.0 and `sfx/cc0-audio/` as CC0. Our fetch script copies only those two identified collections. Read [our asset notices](../LICENSES/THIRD_PARTY_ASSETS.md).
 
 ## 6. juztripper/roblox-icon-tool
 https://github.com/juztripper/roblox-icon-tool
@@ -60,6 +60,7 @@ https://github.com/juztripper/roblox-icon-tool
 
 - A public GitHub repository is not automatically public domain.
 - An MIT license on source code does not license third-party images.
-- Do not copy a full dataset unless its license explicitly permits redistribution.
-- Prefer linking to original sources and creating original artwork.
-- Keep attribution and license notices attached to any material you are legally permitted to redistribute.
+- A CC BY 4.0 asset may be redistributed and adapted with attribution and license notice.
+- CC0 assets may be reused without copyright attribution, while retaining source metadata is still good practice.
+- Do not copy game thumbnails, logos, or creator-post media unless the relevant rights permit it.
+- Keep attribution and license notices attached to any material you redistribute.
