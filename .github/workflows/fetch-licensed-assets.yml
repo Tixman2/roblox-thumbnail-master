@@ -1,0 +1,41 @@
+name: Fetch licensed reference assets
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout this repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Download only the licensed upstream folders
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/isaiahagi/roblox-ai.git /tmp/roblox-ai
+          git -C /tmp/roblox-ai sparse-checkout set roblox-docs sfx/cc0-audio
+          mkdir -p assets
+          rm -rf assets/roblox-docs assets/sfx-cc0
+          cp -a /tmp/roblox-ai/roblox-docs assets/roblox-docs
+          cp -a /tmp/roblox-ai/sfx/cc0-audio assets/sfx-cc0
+
+      - name: Commit assets to this repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/roblox-docs assets/sfx-cc0
+          if git diff --cached --quiet; then
+            echo "No asset changes to commit."
+            exit 0
+          fi
+          git commit -m "Add licensed Roblox documentation and CC0 audio references"
+          git push
