@@ -13,19 +13,21 @@ The goal is not to imitate generic AI art. Build a clear visual promise, study r
 5. Use the [R6 character direction guide](modules/r6-character-direction.md) when appropriate.
 6. Build prompts with the [prompt engineering playbook](modules/prompt-engineering.md).
 7. Critique results with the [thumbnail critique rubric](modules/thumbnail-critique.md).
-8. Browse the [reference library](references/README.md).
+8. Read the [icon and thumbnail research](references/icon-thumbnail-research.md).
+9. Analyse examples with the [reference analysis sheet](templates/reference-analysis.md).
+10. Browse the [reference library](references/README.md).
 
 ## Repository structure
 
 - `SKILL.md` — main workflow and art-direction rules.
 - `workflows/` — practical ChatGPT and Gemini handoff.
 - `modules/` — composition, R6 direction, prompt engineering and quality critique.
-- `references/` — curated external research and rights notes.
+- `references/` — curated external research, icon/thumbnail findings and rights notes.
 - `assets/` — destination for legally redistributable reference collections.
 - `scripts/fetch-licensed-assets.ps1` — optional PC script for approved upstream collections.
 - `.github/workflows/fetch-licensed-assets.yml` — mobile-friendly GitHub Actions workflow for fetching the approved collections.
 - `LICENSES/THIRD_PARTY_ASSETS.md` — third-party attribution and license notices.
-- `templates/` — reusable creative brief.
+- `templates/` — reusable creative brief and reference-analysis sheet.
 
 ## Using it with AI models
 
